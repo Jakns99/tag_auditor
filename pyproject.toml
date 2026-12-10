@@ -8,4 +8,4 @@ dependencies = ["boto3"]
 dev = ["pytest"]
 
 [tool.pytest.ini_options]
-python_path = ["src"]
+pythonpath = ["src"]
