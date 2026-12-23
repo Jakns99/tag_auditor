@@ -5,6 +5,7 @@
 crash.log
 infra/build/
 infra/backend.hcl
+*.zip
 
 # Python
 __pycache__/
